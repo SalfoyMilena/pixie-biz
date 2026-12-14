@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIXIE BIZ שיווק לעסקי יופי</title>
+<meta name="description" content="שיווק לעסקים קטנים בתחום היופי והטיפוח: קמפיינים במטא, שאלון קצר, מעקב אחרי לידים ורילסים בלי לצלם. בדיקת פרופיל חינמית תוך 24 שעות.">
+<meta property="og:title" content="PIXIE BIZ · שיווק לעסקי יופי">
+<meta property="og:description" content="העוקבות שלך הופכות לתורים קבועים. בדיקת פרופיל חינמית תוך 24 שעות.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#160f2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-11 -11 22 22'%3E%3Crect x='-11' y='-11' width='22' height='22' rx='5' fill='%23160f2e'/%3E%3Cpath d='M0,-8 C.8,-1.6 1.6,-.8 8,0 C1.6,.8 .8,1.6 0,8 C-.8,1.6 -1.6,.8 -8,0 C-1.6,-.8 -.8,-1.6 0,-8Z' fill='%23f0c869'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--night:#160f2e;--night2:#221847;--violet:#3a2a6e;--mist:#f2edfb;--mist2:#e6ddf8;--lilac:#c9b8ff;
+--gold:#f0c869;--gold2:#ffe3a3;--rose:#f5a8cb;--ink:#21183d;--soft:#5d5280;--on:#f4f0ff;--onsoft:#cfc5ef}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--on);font:17px/1.6 Heebo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(36px,6.2vw,56px)}h2{font-size:clamp(28px,4.4vw,44px)}h3{font-size:22px}
+p{margin:0 0 1em}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,92px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));position:relative}
+.wrap{max-width:1180px;margin:0 auto;position:relative}
+.light{background:var(--mist);color:var(--ink)}
+.light .sub{color:var(--soft)}
+.sub{color:var(--onsoft);max-width:42em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2a1d05;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 0 0 1px #fff6 inset,0 10px 30px #f0c86955}
+.btn:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+.btn svg{width:18px;height:18px}
+.fine{font-size:14px;color:var(--onsoft);margin-top:12px}
+.spark{fill:var(--gold)}
+
+/* stars field */
+.sky{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.sky i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.55}
+.sky i.b{width:5px;height:5px;background:var(--gold2);box-shadow:0 0 10px 2px #f0c86966;opacity:.9}
+@media(prefers-reduced-motion:no-preference){.sky i.b{animation:tw 3.5s ease-in-out infinite}.sky i.b:nth-child(odd){animation-delay:1.6s}}
+@keyframes tw{50%{opacity:.25}}
+
+/* nav */
+nav{background:var(--night);color:var(--on);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,16px);border-bottom:1px solid #ffffff14}
+nav b{font-family:"Cinzel Decorative",Georgia,serif;font-size:22px;letter-spacing:1px;color:var(--gold2);display:flex;align-items:center;gap:8px;direction:ltr}
+nav b svg{width:20px;height:20px}
+nav span{display:flex;gap:18px}
+nav a{font-size:15px;text-decoration:none;border-bottom:1px solid #ffffff55;padding:8px 0}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 20% 30%,var(--violet),var(--night) 70%);padding-top:28px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p.lead{font-size:clamp(18px,2.2vw,21px);color:var(--onsoft);max-width:34em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.chips li{background:#ffffff10;border:1px solid #c9b8ff44;border-radius:999px;padding:5px 14px;font-size:15px;color:var(--on)}
+
+/* portal + phone */
+.portal{position:relative;width:min(420px,92vw);aspect-ratio:1/1.12;margin:0 auto;display:grid;place-items:center}
+.portal:before{content:"";position:absolute;inset:6% 4%;border-radius:50%;background:radial-gradient(circle,#c9b8ff40,#c9b8ff10 55%,transparent 70%)}
+.portal svg.wand{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.phone{width:min(260px,64vw);aspect-ratio:9/18.5;border-radius:40px;background:#0d0820;padding:11px;box-shadow:0 30px 60px #0009,0 0 0 1px #c9b8ff55,0 0 50px #c9b8ff33;position:relative;z-index:1}
+.screen{height:100%;border-radius:30px;background:#fbf8ff;color:var(--ink);overflow:hidden;display:flex;flex-direction:column;gap:9px;padding:32px 11px 13px;font-size:12.5px;position:relative}
+.screen:before{content:"";position:absolute;top:10px;left:50%;width:80px;height:17px;margin-left:-40px;border-radius:12px;background:#0d0820}
+.ad{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 10px #21183d18}
+.ad .img{height:86px;background:linear-gradient(160deg,#d9ccff,#f5c6dc);position:relative}
+.ad .img i{position:absolute;bottom:-14px;right:18px;width:70px;height:70px;border-radius:50%;background:#fff3f8;box-shadow:inset -8px -6px 0 #f1cfe0}
+.ad .img u{position:absolute;top:16px;left:16px;width:36px;height:54px;border-radius:10px 10px 6px 6px;background:#fff;box-shadow:inset 0 13px 0 var(--violet)}
+.ad .t{padding:8px 10px}
+.ad .t b{display:block;font-size:13px}
+.ad .t span{display:inline-block;margin-top:6px;background:var(--violet);color:#fff;border-radius:999px;padding:2px 12px;font-size:12px}
+.tag{font-size:11px;color:#7c7299}
+.quiz{background:#fff;border-radius:16px;padding:10px;box-shadow:0 2px 10px #21183d18}
+.quiz b{display:block;margin-bottom:5px}
+.quiz div{border:1px solid #e3dbf7;border-radius:10px;padding:5px 8px;margin-top:5px}
+.quiz div.on{border-color:var(--violet);background:#efe9ff}
+.wa{margin-top:auto;align-self:flex-start;background:#dcf8c6;border-radius:14px 14px 14px 4px;padding:8px 10px;max-width:88%;box-shadow:0 2px 6px #0001}
+.wa small{display:block;color:#5d7a52;font-size:11px}
+
+/* who */
+.who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.who ul{margin:0;padding:0;list-style:none}
+.who li{padding:13px 0;border-bottom:1px solid #d9cff3;font-size:18px;display:flex;gap:12px;align-items:center}
+.who li:last-child{border:0}
+.who li svg{width:16px;height:16px;flex:none;fill:#b48a2c}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.step{background:#ffffff0c;border:1px solid #c9b8ff33;border-radius:24px;padding:24px 18px}
+.step b{display:block;font-size:19px;margin-bottom:6px}
+.step em{font-style:normal;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold2),var(--gold));color:#2a1d05;font-weight:700;margin-bottom:14px;box-shadow:0 0 18px #f0c86955}
+.step p{color:var(--onsoft);font-size:16px;margin:0}
+
+/* reels */
+.reels{background:var(--night2)}
+.reels .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.strip{display:flex;gap:12px;justify-content:center}
+.reel{width:30%;max-width:132px;aspect-ratio:9/16;border-radius:18px;padding:12px 10px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700;font-size:14px;line-height:1.25;color:var(--ink);position:relative;overflow:hidden;box-shadow:0 14px 30px #0006}
+.reel:nth-child(1){background:linear-gradient(170deg,#e9e1ff,#c9b8ff)}.reel:nth-child(2){background:linear-gradient(170deg,#ffe8f2,#f5a8cb);transform:translateY(-18px)}.reel:nth-child(3){background:linear-gradient(170deg,#fff2d2,#f0c869)}
+.reel:before{content:"";position:absolute;top:12px;right:10px;border-style:solid;border-width:8px 13px 8px 0;border-color:transparent #21183d99 transparent transparent}
+
+/* case */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:#d9cff3;border-radius:24px;overflow:hidden;margin:28px 0}
+.stats div{background:#fff;padding:22px 16px}
+.stats strong{display:block;font-family:"Frank Ruhl Libre",Georgia,serif;font-size:clamp(32px,4.4vw,48px);line-height:1;color:var(--violet)}
+.stats span{color:var(--soft);font-size:15px}
+.learn{border-inline-start:4px solid #b48a2c;padding-inline-start:16px;color:var(--soft);max-width:46em}
+
+/* examples */
+.exg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.exc{background:#fff;color:#3d2e22;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 14px 34px #0005}
+.exc h3{margin:0;color:var(--ink)}
+.exc p{margin:0;color:#6b5a4b;font-size:16px}
+.exc a.more{margin-top:auto;font-weight:700;color:#7a4f12;text-decoration:none;border-bottom:2px solid #e6d5b8;align-self:flex-start;padding:8px 0}
+.mock{border-radius:18px;padding:16px;background:#fbf6ee;border:1px solid #e6d5b8;font-size:14px}
+.sun{width:46px;height:46px;border-radius:50%;background:#e8b65a;box-shadow:0 0 0 7px #f3d9a3,0 0 0 14px #faecd0;margin:8px auto 18px}
+.mock b{display:block;text-align:center;font-size:18px;font-family:"Frank Ruhl Libre",Georgia,serif}
+.mock .off{text-align:center;margin:6px 0 0}
+.mock .off s{opacity:.6}
+.mock .f{background:#fff;border:1px solid #e6d5b8;border-radius:10px;padding:6px 10px;margin-top:6px;color:#8a7a6a}
+.mock .opts{display:flex;gap:6px;margin-top:6px}.mock .opts span{flex:1;text-align:center;border:1px solid #e6d5b8;border-radius:10px;padding:5px 0;background:#fff}
+.mock .go{margin-top:10px;background:#c8963e;color:#fff;text-align:center;border-radius:24px;padding:8px}
+.ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.ig i{aspect-ratio:1;border-radius:6px;background:#f3d9a3}.ig i:nth-child(2n){background:#f0c6c0}.ig i:nth-child(3n){background:#e6d5b8}
+
+/* prices */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px;align-items:stretch}
+.plan{background:#fff;border-radius:26px;padding:28px 22px;display:flex;flex-direction:column;box-shadow:0 8px 26px #21183d14;border:1px solid #e3dbf7}
+.plan.main{background:radial-gradient(120% 80% at 80% 0%,var(--violet),var(--night));color:var(--on);transform:translateY(-10px);border:1px solid #f0c86977;box-shadow:0 18px 40px #21183d44}
+.plan.main .crown{align-self:flex-start;background:var(--gold);color:#2a1d05;font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.plan h3{margin-bottom:4px}
+.plan .price{font-family:"Frank Ruhl Libre",Georgia,serif;font-size:42px;line-height:1.1;margin:12px 0 2px}
+.plan.main .price{color:var(--gold2)}
+.plan .per{font-size:15px;opacity:.8}
+.plan ul{padding:0;margin:16px 0 0;list-style:none;font-size:16px}
+.plan li{padding:7px 0;border-top:1px solid #21183d12}
+.plan.main li{border-color:#ffffff1f}
+.plan .later{margin-top:auto;padding-top:14px;font-size:14px;opacity:.8}
+.trial{margin-top:24px;background:#fff;border:2px dashed #b48a2c;border-radius:22px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.trial p{margin:0;font-size:18px}
+
+/* about + faq */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+details{border-bottom:1px solid #c9b8ff33;padding:14px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:30px}
+details p{color:var(--onsoft);margin:8px 0 0}
+
+/* final */
+.final{background:radial-gradient(90% 120% at 50% 100%,var(--violet),var(--night) 75%);text-align:center;overflow:hidden}
+.final p{color:var(--onsoft)}
+footer{background:#0f0a22;color:var(--onsoft);text-align:center;font-size:14px;padding:22px 16px}
+footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter-spacing:1px}
+
+@media(max-width:860px){
+ .hero .wrap,.who .wrap,.reels .wrap,.two{grid-template-columns:minmax(0,1fr)}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .plans,.exg{grid-template-columns:minmax(0,1fr)}.plan.main{transform:none}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.btn{width:100%}nav span{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="st" d="M0,-10 C1,-2 2,-1 10,0 C2,1 1,2 0,10 C-1,2 -2,1 -10,0 C-2,-1 -1,-2 0,-10Z"/></defs></svg>
+
+<nav><b><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" class="spark"/></svg><span data-brand>PIXIE BIZ</span></b><span><a href="#examples">דוגמאות</a><a href="#prices">מחירים</a></span></nav>
+
+<header class="hero band">
+ <div class="sky" aria-hidden="true" data-stars="34"></div>
+ <div class="wrap">
+  <div>
+   <h1>קצת קסם, הרבה שיטה: <em>העוקבות שלך הופכות לתורים קבועים</em></h1>
+   <p class="lead">שיווק לעסקים קטנים בתחום היופי והטיפוח: קמפיין במטא, שאלון קצר ומעקב אחרי כל פנייה, עם קריאייטיבים ורילסים שאני מכינה בלי שתצטרכי לצלם.</p>
+   <ul class="chips"><li>קמפיינים במטא</li><li>עיצוב מודעות</li><li>רילסים בלי צילום</li><li>מעקב אחרי לידים</li></ul>
+   <a class="btn cta" href="#"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקת פרופיל חינמית</a>
+   <p class="fine">3 תיקונים מדויקים לאינסטגרם ולגוגל, תוך 24 שעות. בלי שיחת מכירה.</p>
+  </div>
+  <div class="portal">
+   <svg class="wand" viewBox="0 0 420 470" aria-hidden="true">
+    <defs><linearGradient id="trail" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f0c869" stop-opacity="0"/><stop offset="1" stop-color="#ffe3a3" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2a6e"/><stop offset="1" stop-color="#160f2e"/></linearGradient></defs>
+    <path d="M40,420 C70,300 150,250 210,240 C300,225 350,160 360,70" fill="none" stroke="url(#trail)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g transform="translate(372 52) rotate(38)">
+     <rect x="-5" y="0" width="10" height="120" rx="5" fill="url(#stick)" stroke="#c9b8ff" stroke-width="1.5"/>
+     <rect x="-6" y="96" width="12" height="16" rx="3" fill="#f0c869"/>
+    </g>
+    <g fill="#f0c869"><use href="#st" transform="translate(372 46) scale(2.4)"/><use href="#st" transform="translate(330 120) scale(.9)"/><use href="#st" transform="translate(70 360) scale(1.1)"/><use href="#st" transform="translate(30 170) scale(.7)"/><use href="#st" transform="translate(395 300) scale(1)"/></g>
+    <g fill="#ffe3a3"><circle cx="300" cy="200" r="3"/><circle cx="120" cy="290" r="2.5"/><circle cx="90" cy="80" r="2"/><circle cx="385" cy="380" r="2.5"/></g>
+    <path d="M70,58 a34,34 0 1,0 34,46 a26,26 0 1,1 -34,-46Z" fill="#e6ddf8" opacity=".85"/>
+   </svg>
+   <div class="phone" aria-label="המחשה: מודעה, שאלון קצר ותור שנקבע">
+    <div class="screen">
+     <div class="ad">
+      <div class="img"><i></i><u></u></div>
+      <div class="t"><span class="tag">ממומן</span><b>רגע של שקט בשבוע עמוס</b>טיפול פנים ראשון במחיר היכרות<br><span>לשאלון הקצר</span></div>
+     </div>
+     <div class="quiz"><b>מה הכי חשוב לך בטיפול?</b><div>עור נקי וזוהר</div><div class="on">זמן לעצמי</div><div>טיפול באקנה</div></div>
+     <div class="wa">מעולה, קבענו! נתראה ביום שלישי ב-18:00<small>18:02 ✓✓</small></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="who band light">
+ <div class="wrap">
+  <div>
+   <h2>בשביל מי זה</h2>
+   <p class="sub">לעסק של אדם אחד עד שלושה, שחי מאינסטגרם ומוואטסאפ. את עושה את הטיפולים, עונה להודעות ומנהלת הכל לבד, ואין לך זמן לשיווק.</p>
+  </div>
+  <ul>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>קוסמטיקה וטיפולי פנים</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>גבות, ריסים ואיפור קבוע</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>ציפורניים</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>פילאטיס, יוגה וסטודיו קטן</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="sky" aria-hidden="true" data-stars="16"></div>
+ <div class="wrap">
+  <h2>הקסם שעובד גם כשאת בטיפול</h2>
+  <p class="sub">אני דואגת לכל הדרך, מהרגע שמישהי רואה את המודעה ועד שהיא קובעת תור. בכל שלב אני בודקת מה עובד ומה אפשר לשפר.</p>
+  <div class="steps">
+   <div class="step"><em>1</em><b>מודעה במטא</b><p>אני כותבת ומעצבת את המודעה, ומכוונת אותה לנשים באזור שלך.</p></div>
+   <div class="step"><em>2</em><b>שאלון קצר</b><p>במקום "שלחי הודעה", שאלון של דקה שמבין מה הלקוחה צריכה.</p></div>
+   <div class="step"><em>3</em><b>מעקב אחרי כל פנייה</b><p>כל ליד מגיע אלייך מסודר, עם הודעה מוכנה לוואטסאפ.</p></div>
+   <div class="step"><em>4</em><b>תור, ואז עוד תור</b><p>תזכורות ובקשת ביקורת אוטומטיות שמחזירות לקוחות.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="reels band">
+ <div class="wrap">
+  <div class="strip" aria-hidden="true">
+   <div class="reel">3 טעויות בשגרת הבוקר</div>
+   <div class="reel">מה קורה לעור בחורף</div>
+   <div class="reel">לפני הטיפול הראשון</div>
+  </div>
+  <div>
+   <h2>רילסים של ערך, בלי שתצטרכי לצלם</h2>
+   <p class="sub">רוב בעלות העסקים יודעות שצריך תוכן, ופשוט אין להן זמן לעמוד מול מצלמה. אני מכינה רילסים של טיפים וערך מוסף לתחום שלך, מוכנים לפרסום, בלי לבקש ממך אף סרטון.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band light" id="case">
+ <div class="wrap">
+  <h2>מה בניתי ל-SELENA Beauty &amp; Aesthetics</h2>
+  <p class="sub" style="max-width:44em">קליניקה לטיפולי פנים בבאר שבע. בדצמבר העליתי לה קמפיין במטא בעברית וברוסית, ממוקד בעיר, שמזמין לשלוח הודעה ישירה באינסטגרם. כל פנייה מקבלת תשובה אישית ומהירה, עם הצעה לשעה פנויה.</p>
+  <div class="stats">
+   <div><strong>10</strong><span>לקוחות קבעו תור</span></div>
+   <div><strong>36</strong><span>שיחות חדשות באינסטגרם</span></div>
+   <div><strong>261 ₪</strong><span>תקציב פרסום עד עכשיו</span></div>
+   <div><strong>26 ₪</strong><span>בערך לכל לקוחה שקבעה תור</span></div>
+  </div>
+  <p class="fine" style="color:var(--soft);margin-top:-10px">הקמפיין רץ מ-6 בדצמבר והוא עדיין פעיל, כך שהמספרים עוד יעלו. נתוני ההוצאה וההודעות מ-Meta Ads Manager, נכון ל-12 בדצמבר 2026.</p>
+  <p class="learn">לפני כן, בנובמבר, קמפיין השאלון של הקליניקה הביא 1,081 כניסות בתקציב של 400 ₪. על הנתונים שלו בניתי את קמפיין דצמבר, שהוא הכי חזק עד עכשיו. ככה אני עובדת: כל קמפיין נמדד, והבא אחריו חזק עוד יותר.</p>
+ </div>
+</section>
+
+<section class="band" id="examples" style="background:var(--night2)">
+ <div class="sky" aria-hidden="true" data-stars="14"></div>
+ <div class="wrap">
+  <h2>דוגמאות מהעבודה עם SELENA</h2>
+  <p class="sub">ככה זה נראה בפועל: מסר אחד ברור, דף הטבה קצר בעברית וברוסית, ותוכן באינסטגרם של הקליניקה, בצבעים של הקליניקה עצמה.</p>
+  <div class="exg">
+   <div class="exc">
+    <h3>המסר של הקמפיין</h3>
+    <div class="mock"><div class="sun"></div><b>מגיע לך רגע של שקט</b><p class="off">טיפול היכרות ב-240 ₪ <s>350 ₪</s></p></div>
+    <p>במקום "מבצע על טיפולי פנים", מסר על זמן לעצמך בשבוע עמוס, בעיצוב שממשיך את השמש מהלוגו של הקליניקה.</p>
+   </div>
+   <div class="exc">
+    <h3>דף ההטבה</h3>
+    <div class="mock"><b>מגיע לך רגע של שקט</b><div class="f">השם שלך</div><div class="f">טלפון</div><div class="opts"><span>בוקר</span><span>צהריים</span><span>ערב</span></div><div class="go">שלחי לי את ההטבה</div></div>
+    <p>שלוש שאלות בלבד, כדי שיהיה קל להשאיר פרטים מהטלפון. גרסה בעברית וגרסה ברוסית.</p>
+    <a class="more" href="https://tally.so/r/J1d41X" target="_blank" rel="noopener">לראות את הדף האמיתי</a>
+   </div>
+   <div class="exc">
+    <h3>האינסטגרם של הקליניקה</h3>
+    <div class="ig" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p>טיפים, רילסים ותוכן שמביא את הקהל הנכון לקמפיין.</p>
+    <a class="more" href="https://www.instagram.com/selena_beauty_clinic_/" target="_blank" rel="noopener">לראות באינסטגרם</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band light" id="prices">
+ <div class="wrap">
+  <h2>מחירי השקה</h2>
+  <p class="sub">אני בתחילת הדרך, אז המחירים עכשיו נמוכים בכוונה. בלי התחייבות, אפשר להפסיק בכל חודש.</p>
+  <div class="plans">
+   <div class="plan">
+    <h3>סידור בסיס</h3><span class="per">חד פעמי</span>
+    <div class="price">390 ₪</div>
+    <ul><li>שכתוב ביו והיילייטס</li><li>סידור פרופיל הגוגל</li><li>הודעת פתיחה אוטומטית בוואטסאפ ביזנס</li><li>3 תבניות לפוסטים</li></ul>
+   </div>
+   <div class="plan main">
+    <span class="crown">הכי מבוקשת</span>
+    <h3>לידים מקמפיין</h3><span class="per">לחודש, בנוסף לתקציב הפרסום</span>
+    <div class="price">890 ₪</div>
+    <ul><li>קמפיין במטא כולל עיצוב המודעות</li><li>שאלון או דף נחיתה</li><li>מעקב אחרי כל ליד</li><li>דוח קצר כל שבוע</li></ul>
+    <p class="later">תקציב פרסום אפשר להתחיל מ-400 ₪ בחודש</p>
+   </div>
+   <div class="plan">
+    <h3>שיווק מלא</h3><span class="per">לחודש, בנוסף לתקציב הפרסום</span>
+    <div class="price">1,890 ₪</div>
+    <ul><li>כל מה שבחבילת הלידים</li><li>8 רילסים של ערך מוסף, בלי לצלם</li><li>תזכורות תור ובקשת ביקורת אוטומטיות</li><li>פגישת אסטרטגיה חודשית</li></ul>
+   </div>
+  </div>
+  <div class="trial">
+   <p><b>ל-3 העסקים הראשונים:</b> חודש ניסיון בחבילת הלידים ב-490 ₪, בתמורה להמלצה כתובה.</p>
+   <a class="btn cta" href="#">אני רוצה לבדוק</a>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2>נעים להכיר, אני מילנה</h2>
+   <p class="sub">יש לי 5 שנות ניסיון בפיתוח תוכנה, וביום אני מנהלת צוות פיתוח. אני עובדת עם כלי ה-AI החדשים ביותר, וזה מה שאני מביאה לשיווק: מערכות שרצות לבד ומספרים שאפשר לבדוק.</p>
+   <p class="sub">אני עונה בעצמי לכל פנייה, ולא מעבירה אותך לנציגה.</p>
+  </div>
+  <div>
+   <h2>שאלות</h2>
+   <details><summary>מה מקבלים בבדיקה החינמית?</summary><p>אני עוברת על האינסטגרם ועל פרופיל הגוגל של העסק ושולחת תוך 24 שעות 3 תיקונים מוחשיים, עם הסבר איך לעשות אותם לבד בחצי שעה. בלי שיחת מכירה.</p></details>
+   <details><summary>אני צריכה לצלם סרטונים?</summary><p>לא. את הרילסים והמודעות אני מכינה בעצמי. אם יש לך תמונות של עבודות, הן עוזרות, אבל זה לא תנאי.</p></details>
+   <details><summary>כמה תקציב פרסום צריך?</summary><p>אפשר להתחיל מ-400 ₪ בחודש.</p></details>
+   <details><summary>יש התחייבות?</summary><p>לא. משלמים חודש בחודש ואפשר להפסיק בכל שלב.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="final band">
+ <div class="sky" aria-hidden="true" data-stars="24"></div>
+ <div class="wrap">
+  <h2>רוצה לדעת מה הייתי משנה אצלך?</h2>
+  <p>השאירי פרטים ותקבלי 3 תיקונים לפרופיל, בחינם, תוך 24 שעות.</p>
+  <a class="btn cta" href="#"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקת פרופיל חינמית</a>
+ </div>
+</section>
+
+<footer><b data-brand>PIXIE BIZ</b> · שיווק לעסקים קטנים בתחום היופי והטיפוח</footer>
+
+<script>
+{
+ // החלפת שם העסק: משנים רק את השורה הזו
+ const BRAND = "PIXIE BIZ";
+ // קישור לטופס הבדיקה החינמית ב-Tally
+ const FORM = "https://tally.so/r/peLPrV?utm_source=landing";
+ document.querySelectorAll("[data-brand]").forEach(e => e.textContent = BRAND);
+ document.title = BRAND + " שיווק לעסקי יופי";
+ document.querySelectorAll("a.cta").forEach(a => { a.href = FORM; a.target = "_blank"; a.rel = "noopener"; });
+ // כוכבים קבועים ברקע (אותו סידור בכל טעינה)
+ let seed = 7;
+ const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+ document.querySelectorAll(".sky").forEach(s => {
+  const n = +s.dataset.stars || 12;
+  s.innerHTML = Array.from({length: n}, (_, i) =>
+   `<i class="${i % 5 === 0 ? "b" : ""}" style="top:${(rnd()*96).toFixed(1)}%;left:${(rnd()*98).toFixed(1)}%"></i>`).join("");
+ });
+}
+</script>
+</body>
+</html>
