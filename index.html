@@ -122,6 +122,13 @@ nav a{font-size:15px;text-decoration:none;border-bottom:1px solid #ffffff55;padd
 .mock .f{background:#fff;border:1px solid #e6d5b8;border-radius:10px;padding:6px 10px;margin-top:6px;color:#8a7a6a}
 .mock .opts{display:flex;gap:6px;margin-top:6px}.mock .opts span{flex:1;text-align:center;border:1px solid #e6d5b8;border-radius:10px;padding:5px 0;background:#fff}
 .mock .go{margin-top:10px;background:#c8963e;color:#fff;text-align:center;border-radius:24px;padding:8px}
+.bars .cap{display:block;font-size:13px;color:#8a7a6a;margin-bottom:10px}
+.bar{display:grid;grid-template-columns:44px 1fr 52px;align-items:center;gap:8px;margin-top:8px;font-size:14px}
+.bar i{height:14px;border-radius:7px;background:linear-gradient(to left,#e6d5b8 var(--w),transparent var(--w))}
+.bar b{font-family:inherit;font-size:14px;text-align:end;display:block}
+.bar.win{font-weight:700}.bar.win i{background:linear-gradient(to left,#c8963e var(--w),transparent var(--w))}.bar.win b{color:#7a4f12}
+.move{margin-top:14px;padding-top:12px;border-top:1px dashed #e6d5b8;font-size:14px;line-height:1.7}
+.move s{opacity:.6}.move strong{color:#7a4f12}
 .ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
 .ig a{position:relative;display:block;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#e6d5b8}
 .ig img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
@@ -271,12 +278,18 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
  <div class="sky" aria-hidden="true" data-stars="14"></div>
  <div class="wrap">
   <h2>דוגמאות מהעבודה עם SELENA</h2>
-  <p class="sub">ככה זה נראה בפועל: מסר אחד ברור, דף הטבה קצר בעברית וברוסית, ותוכן באינסטגרם של הקליניקה, בצבעים של הקליניקה עצמה.</p>
+  <p class="sub">ככה זה נראה בפועל: מעקב יומי אחרי כל שקל בפרסום, דף הטבה קצר בעברית וברוסית, ותוכן באינסטגרם של הקליניקה, בצבעים של הקליניקה עצמה.</p>
   <div class="exg">
    <div class="exc">
-    <h3>המסר של הקמפיין</h3>
-    <div class="mock"><div class="sun"></div><b>מגיע לך רגע של שקט</b><p class="off">טיפול היכרות ב-240 ₪ <s>350 ₪</s></p></div>
-    <p>במקום "מבצע על טיפולי פנים", מסר על זמן לעצמך בשבוע עמוס, בעיצוב שממשיך את השמש מהלוגו של הקליניקה.</p>
+    <h3>כל שקל הולך למה שעובד</h3>
+    <div class="mock bars">
+     <span class="cap">כמה עלתה כל שיחה חדשה, לפי מקום המודעה</span>
+     <div class="bar win"><span>רילס</span><i style="--w:37%"></i><b>2.9 ₪</b></div>
+     <div class="bar"><span>פיד</span><i style="--w:82%"></i><b>6.4 ₪</b></div>
+     <div class="bar"><span>סטורי</span><i style="--w:100%"></i><b>7.8 ₪</b></div>
+     <div class="move"><s>רוסית: 25.6 ₪ לשיחה</s> ← עצרתי<br><strong>עברית: 5.6 ₪ לשיחה</strong> ← הגדלתי</div>
+    </div>
+    <p>אני בודקת את המודעות כל יום. מה שלא מחזיר את עצמו נעצר, והכסף עובר למה שמביא פניות. ככה לקוחה שקבעה תור עלתה בערך 26 ₪ בפרסום.</p>
    </div>
    <div class="exc">
     <h3>דף ההטבה</h3>
