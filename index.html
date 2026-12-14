@@ -123,7 +123,10 @@ nav a{font-size:15px;text-decoration:none;border-bottom:1px solid #ffffff55;padd
 .mock .opts{display:flex;gap:6px;margin-top:6px}.mock .opts span{flex:1;text-align:center;border:1px solid #e6d5b8;border-radius:10px;padding:5px 0;background:#fff}
 .mock .go{margin-top:10px;background:#c8963e;color:#fff;text-align:center;border-radius:24px;padding:8px}
 .ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
-.ig i{aspect-ratio:1;border-radius:6px;background:#f3d9a3}.ig i:nth-child(2n){background:#f0c6c0}.ig i:nth-child(3n){background:#e6d5b8}
+.ig a{position:relative;display:block;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#e6d5b8}
+.ig img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.ig a:hover img{transform:scale(1.05)}
+.ig a.r:after{content:"";position:absolute;top:7px;left:7px;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #fff;filter:drop-shadow(0 1px 2px #0008)}
 
 /* prices */
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px;align-items:stretch}
@@ -283,7 +286,14 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
    </div>
    <div class="exc">
     <h3>האינסטגרם של הקליניקה</h3>
-    <div class="ig" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="ig">
+     <a href="https://www.instagram.com/selena_beauty_clinic_/p/Dg0NxJhqfD7/" target="_blank" rel="noopener"><img src="img/selena-60sec.jpg" alt="קרוסלה: כלל 60 השניות בניקוי הפנים" loading="lazy" width="400" height="500"></a>
+     <a class="r" href="https://www.instagram.com/selena_beauty_clinic_/reel/Dgxv2F3mfcf/" target="_blank" rel="noopener"><img src="img/selena-giluach.jpg" alt="רילס: מגלחים שערות דקות בפנים?" loading="lazy" width="400" height="500"></a>
+     <a href="https://www.instagram.com/selena_beauty_clinic_/p/Dg10yXYnzhE/" target="_blank" rel="noopener"><img src="img/selena-nerot.jpg" alt="פוסט: שמונה נרות, שמונה סופגניות" loading="lazy" width="400" height="500"></a>
+     <a href="https://www.instagram.com/selena_beauty_clinic_/p/DgxXzUTBCng/" target="_blank" rel="noopener"><img src="img/selena-evel.jpg" alt="פוסט: 5 שלבי האבל כשהקרם האהוב מפסיק להיות מיוצר" loading="lazy" width="400" height="500"></a>
+     <a class="r" href="https://www.instagram.com/selena_beauty_clinic_/reel/Dg5a5R_CMJF/" target="_blank" rel="noopener"><img src="img/selena-choizer.jpg" alt="רילס: חוזר כל חודש וכואב? זה כבר לטיפול מקצועי" loading="lazy" width="400" height="500"></a>
+     <a href="https://www.instagram.com/selena_beauty_clinic_/p/Dg6-Zh7wGC2/" target="_blank" rel="noopener"><img src="img/selena-milia.jpg" alt="פוסט: קוראים להן מיליה" loading="lazy" width="400" height="500"></a>
+    </div>
     <p>טיפים, רילסים ותוכן שמביא את הקהל הנכון לקמפיין.</p>
     <a class="more" href="https://www.instagram.com/selena_beauty_clinic_/" target="_blank" rel="noopener">לראות באינסטגרם</a>
    </div>
