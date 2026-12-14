@@ -177,21 +177,21 @@ nav a{font-size:15px;text-decoration:none;border-bottom:1px solid #ffffff55;padd
 .fairy{background:linear-gradient(165deg,#ffe3a3,#f0c869 40%,#c9b8ff);color:#2a1d05;box-shadow:0 0 0 1px #fff6 inset,0 20px 60px #f0c86955}
 .fairy li{border-color:#2a1d0522}.fairy li svg{fill:#7a4f12}
 .fairy .tag{background:#2a1d05cc;color:var(--gold2)}
-.lead{background:linear-gradient(165deg,#e9eef7,#aeb9d4 55%,#6f7fa8);color:#141b2e;box-shadow:0 0 0 1px #fff8 inset,0 20px 60px #0008}
-.lead li{border-color:#141b2e22}.lead li svg{fill:#2f3d63}
-.lead .tag{background:#141b2ecc;color:#e9eef7}
+.tech{background:linear-gradient(165deg,#e9eef7,#aeb9d4 55%,#6f7fa8);color:#141b2e;box-shadow:0 0 0 1px #fff8 inset,0 20px 60px #0008}
+.tech li{border-color:#141b2e22}.tech li svg{fill:#2f3d63}
+.tech .tag{background:#141b2ecc;color:#e9eef7}
 .amp{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,var(--gold2),var(--gold));color:#2a1d05;font:700 40px/1 "Frank Ruhl Libre",Georgia,serif;box-shadow:0 0 0 6px #f0c86933,0 0 40px #f0c869aa}
 .duo .both{margin:34px auto 0;font:700 clamp(22px,3vw,30px)/1.2 "Frank Ruhl Libre",Georgia,serif;color:var(--gold2)}
 .js .duo .fairy{transform:translateX(40px) rotate(2deg);opacity:0}
-.js .duo .lead{transform:translateX(-40px) rotate(-2deg);opacity:0}
+.js .duo .tech{transform:translateX(-40px) rotate(-2deg);opacity:0}
 .js .duo .amp{transform:scale(0)}
-.js .duo.in .fairy,.js .duo.in .lead{transform:none;opacity:1;transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.js .duo.in .fairy,.js .duo.in .tech{transform:none;opacity:1;transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s}
 .js .duo.in .amp{transform:scale(1);transition:transform .6s .5s cubic-bezier(.3,1.6,.5,1)}
-@media(hover:hover){.duo.in .fairy:hover{transform:translateY(-8px) rotate(-1deg)}.duo.in .lead:hover{transform:translateY(-8px) rotate(1deg)}}
+@media(hover:hover){.duo.in .fairy:hover{transform:translateY(-8px) rotate(-1deg)}.duo.in .tech:hover{transform:translateY(-8px) rotate(1deg)}}
 @media(prefers-reduced-motion:no-preference){.amp{animation:glow 3s ease-in-out infinite}}
 @keyframes glow{50%{box-shadow:0 0 0 12px #f0c86922,0 0 60px #f0c869}}
-@media(prefers-reduced-motion:reduce){.js .duo .fairy,.js .duo .lead,.js .duo .amp{transform:none;opacity:1}}
-@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}.amp{margin:-34px auto;position:relative;z-index:2}.js .duo .fairy,.js .duo .lead{transform:translateY(30px)}}
+@media(prefers-reduced-motion:reduce){.js .duo .fairy,.js .duo .tech,.js .duo .amp{transform:none;opacity:1}}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}.amp{margin:-34px auto;position:relative;z-index:2}.js .duo .fairy,.js .duo .tech{transform:translateY(30px)}}
 
 /* about + faq */
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
@@ -406,7 +406,7 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
     </ul>
    </div>
    <div class="amp" aria-hidden="true">&amp;</div>
-   <div class="side lead">
+   <div class="side tech">
     <img src="img/milena-lead.jpg" width="640" height="800" alt="מילנה בחולצה כהה, ראש צוות פיתוח" loading="lazy">
     <span class="tag">הצד הטכנולוגי</span>
     <h3>פיתוח וטכנולוגיה</h3>
