@@ -93,8 +93,7 @@ nav a{font-size:15px;text-decoration:none;border-bottom:1px solid #ffffff55;padd
 .who ul{margin:0;padding:0;list-style:none}
 .who li{padding:13px 0;border-bottom:1px solid #d9cff3;font-size:18px;display:flex;gap:12px;align-items:center}
 .who li:last-child{border:0}
-.who h3{margin:22px 0 2px;font-size:21px;color:var(--violet)}.who h3:first-child{margin-top:0}
-.who .grp{margin-bottom:6px}
+.who h3{margin:22px 0 2px;font-size:21px;color:var(--violet)}.who .grp:first-child h3{margin-top:0}
 .who li svg{width:16px;height:16px;flex:none;fill:#b48a2c}
 
 /* steps */
@@ -155,6 +154,9 @@ nav a{font-size:15px;text-decoration:none;border-bottom:1px solid #ffffff55;padd
 .plan .price{font-family:"Frank Ruhl Libre",Georgia,serif;font-size:42px;line-height:1.1;margin:12px 0 2px}
 .plan.main .price{color:var(--gold2)}
 .plan .per{font-size:15px;opacity:.8}
+.plan .vat{font-size:14px;opacity:.75;margin-bottom:2px}
+.plan .was{font-size:15px;margin-top:10px;opacity:.85}
+.plan .was s{opacity:.7}
 .plan ul{padding:0;margin:16px 0 0;list-style:none;font-size:16px}
 .plan li{padding:7px 0;border-top:1px solid #21183d12}
 .plan.main li{border-color:#ffffff1f}
@@ -214,6 +216,16 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.btn{width:100%}nav span{gap:12px}}
+.sticky{display:none}
+@media(max-width:700px){
+ .sticky{display:flex;position:fixed;inset-inline:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:50;min-height:52px;font-size:17px;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+ .sticky.on{transform:none}
+ footer{padding-bottom:90px}
+}
+@media(prefers-reduced-motion:reduce){.sticky{transition:none}}
+.mid{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.mid p{margin:0;font-size:15px;color:var(--soft)}
+.priv{font-size:13px;opacity:.75;margin-top:8px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -221,7 +233,7 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="st" d="M0,-10 C1,-2 2,-1 10,0 C2,1 1,2 0,10 C-1,2 -2,1 -10,0 C-2,-1 -1,-2 0,-10Z"/></defs></svg>
 
-<nav><b><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" class="spark"/></svg><span data-brand>PIXIE BIZ</span></b><span><a href="#how">איך זה עובד</a><a href="#examples">דוגמאות</a><a href="#prices">מחירים</a></span></nav>
+<nav><b><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" class="spark"/></svg><span data-brand>PIXIE BIZ</span></b><span><a href="#examples">דוגמאות</a><a href="#prices">מחירים</a></span></nav>
 
 <header class="hero band">
  <div class="sky" aria-hidden="true" data-stars="34"></div>
@@ -230,10 +242,11 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
    <h1>בלי לקוחות יש רק מוצר. <em>אני מביאה לך את הלקוחות</em></h1>
    <p class="lead">בנית מוצר מעולה או שיש לך עסק טוב, ומה שחסר זה אנשים שיגיעו? אני בונה את כל הדרך: קמפיין במטא, תוכן שעוצר את הגלילה בלי שתצטרכו לצלם, ומעקב אחרי כל פנייה עד שהיא הופכת ללקוח.</p>
    <ul class="chips"><li>קמפיינים במטא</li><li>השקת מוצרים</li><li>רילסים בלי צילום</li><li>מעקב אחרי לידים</li></ul>
-   <p class="proof"><a href="#case">לראות דוגמה מהעבודה: מה בניתי לקליניקה לטיפולי פנים בבאר שבע</a></p>
-   <a class="btn cta" href="#"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקה חינמית</a>
+   <p class="proof"><a href="#case">לראות דוגמה מהעבודה: הקמפיין שבניתי לקליניקה בבאר שבע</a></p>
+   <a class="btn cta" href="#"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקת פרופיל חינמית</a>
    <p class="fine">3 תיקונים מדויקים לאינסטגרם, לגוגל או לדף הנחיתה, תוך 24 שעות. בלי שיחת מכירה.</p>
-   <p class="alt fine">מעדיפים הודעה? <a href="https://ig.me/m/pixie.biz" target="_blank" rel="noopener">כתבו לי "בדיקה" באינסטגרם</a></p>
+   <p class="fine priv">הפרטים שלכם משמשים רק כדי לשלוח לכם את הבדיקה, ולא מועברים לאף אחד.</p>
+   <p class="alt fine">מעדיפים הודעה? <a href="https://wa.me/972525576652?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%9C%D7%A0%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%97%D7%99%D7%A0%D7%9E%D7%99%D7%AA%20%D7%9C%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener">כתבו לי בוואטסאפ</a> או <a href="https://ig.me/m/pixie.biz" target="_blank" rel="noopener">באינסטגרם</a></p>
   </div>
   <div class="portal">
    <svg class="wand" viewBox="0 0 420 470" aria-hidden="true">
@@ -248,14 +261,14 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
     <g fill="#ffe3a3"><circle cx="300" cy="200" r="3"/><circle cx="120" cy="290" r="2.5"/><circle cx="90" cy="80" r="2"/><circle cx="385" cy="380" r="2.5"/></g>
     <path d="M70,58 a34,34 0 1,0 34,46 a26,26 0 1,1 -34,-46Z" fill="#e6ddf8" opacity=".85"/>
    </svg>
-   <div class="phone" aria-label="המחשה: מודעה, שאלון קצר ותור שנקבע">
+   <div class="phone" aria-label="המחשה: מודעה, שאלון קצר ופגישה שנקבעה">
     <div class="screen">
      <div class="ad">
       <div class="img"><i></i><u></u></div>
-      <div class="t"><span class="tag">ממומן</span><b>רגע של שקט בשבוע עמוס</b>טיפול פנים ראשון במחיר היכרות<br><span>לשאלון הקצר</span></div>
+      <div class="t"><span class="tag">ממומן</span><b>שבת בחווה עם הילדים?</b>רכיבת ניסיון ראשונה במחיר היכרות<br><span>לשאלון הקצר</span></div>
      </div>
-     <div class="quiz"><b>מה הכי חשוב לך בטיפול?</b><div>עור נקי וזוהר</div><div class="on">זמן לעצמי</div><div>טיפול באקנה</div></div>
-     <div class="wa">מעולה, קבענו! נתראה ביום שלישי ב-18:00<small>18:02 ✓✓</small></div>
+     <div class="quiz"><b>מה הכי חשוב לכם?</b><div>ביטחון לילדים</div><div class="on">חוויה משפחתית</div><div>שיעור קבוע</div></div>
+     <div class="wa">מעולה, קבענו! נתראה בשבת ב-10:00<small>18:02 ✓✓</small></div>
     </div>
    </div>
   </div>
@@ -269,22 +282,14 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
    <p class="sub">לכל מי שיש לו משהו טוב להציע, וחסרים לו הלקוחות. בין אם בנית מוצר ובין אם יש לך עסק, החלק שחסר הוא אותו חלק: אנשים שמגיעים, פונים וקונים.</p>
   </div>
   <div>
-   <div class="grp">
-    <h3>יש לך עסק</h3>
-    <ul>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>קוסמטיקה וטיפולי פנים</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>גבות, ריסים ואיפור קבוע</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>ציפורניים, פילאטיס וסטודיו קטן</li>
-    </ul>
-   </div>
-   <div class="grp">
-    <h3>בנית מוצר</h3>
-    <ul>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>אפליקציות ופלטפורמות</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>קורסים ומוצרים דיגיטליים</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>מוצר חדש שמחכה להשקה</li>
-    </ul>
-   </div>
+   <div class="grp"><h3>יש לך עסק</h3><ul>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>חנויות קטנות: חיות, ספרים, פרחים</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>חוות סוסים ורכיבה</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>מוסכים וחנויות אופנועים</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>מאפיות ואופים מהבית</li>
+   <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>קליניקות, סטודיו ופילאטיס</li>
+  </ul></div>
+   <div class="grp"><h3>בנית מוצר</h3><ul><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>אפליקציות ופלטפורמות</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>קורסים ומוצרים דיגיטליים</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>מוצר חדש שמחכה להשקה</li></ul></div>
   </div>
  </div>
 </section>
@@ -292,13 +297,13 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
 <section class="band" id="how">
  <div class="sky" aria-hidden="true" data-stars="16"></div>
  <div class="wrap">
-  <h2>יש לך עסק? מהמודעה ועד התור</h2>
-  <p class="sub">אני דואגת לכל הדרך, מהרגע שמישהו רואה את המודעה ועד שהוא קובע תור. בכל שלב אני בודקת מה עובד ומה אפשר לשפר, והקסם ממשיך לעבוד גם כשאת בטיפול.</p>
+  <h2>יש לך עסק? מהמודעה ועד הלקוח</h2>
+  <p class="sub">אני דואגת לכל הדרך, מהרגע שמישהו רואה את המודעה ועד שהוא הופך ללקוח. בכל שלב אני בודקת מה עובד ומה אפשר לשפר.</p>
   <div class="steps">
-   <div class="step"><em>1</em><b>מודעה במטא</b><p>אני כותבת ומעצבת את המודעה, ומכוונת אותה לקהל באזור שלך.</p></div>
+   <div class="step"><em>1</em><b>מודעה במטא</b><p>אני כותבת ומעצבת את המודעה, ומכוונת אותה ללקוחות הנכונים באזור שלכם.</p></div>
    <div class="step"><em>2</em><b>שאלון קצר</b><p>במקום "שלחו הודעה", שאלון של דקה שמבין מה הלקוח צריך.</p></div>
-   <div class="step"><em>3</em><b>מעקב אחרי כל פנייה</b><p>כל ליד מגיע אלייך מסודר, עם הודעה מוכנה לוואטסאפ.</p></div>
-   <div class="step"><em>4</em><b>אף פנייה לא נשכחת</b><p>מי שפנה ולא קבע תור מקבל תזכורת עדינה, כדי שהפנייה תהפוך לתור.</p></div>
+   <div class="step"><em>3</em><b>מעקב אחרי כל פנייה</b><p>כל ליד מגיע אליכם מסודר, עם הודעה מוכנה לוואטסאפ.</p></div>
+   <div class="step"><em>4</em><b>אף פנייה לא נשכחת</b><p>מי שפנה ולא סגר מקבל הודעת תזכורת עדינה, כדי שהפנייה תהפוך ללקוח.</p></div>
   </div>
  </div>
 </section>
@@ -320,13 +325,13 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
 <section class="reels band">
  <div class="wrap">
   <div class="strip" aria-hidden="true">
-   <div class="reel">3 טעויות בשגרת הבוקר</div>
+   <div class="reel">5 רעיונות לסטוריז לחנות ספרים</div>
+   <div class="reel">למה הורים לא נרשמים לחוג רכיבה</div>
    <div class="reel">השקה בלי קונים?</div>
-   <div class="reel">מה המוצר שלך פותר</div>
   </div>
   <div>
    <h2>רילסים של ערך, בלי שתצטרכו לצלם</h2>
-   <p class="sub">כולם יודעים שצריך תוכן, ולרוב פשוט אין זמן לעמוד מול מצלמה. אני מכינה רילסים של טיפים וערך מוסף לתחום שלך או למוצר שלך, מוכנים לפרסום, בלי לבקש ממך אף סרטון.</p>
+   <p class="sub">כולם יודעים שצריך תוכן, ולרוב פשוט אין זמן לעמוד מול מצלמה. אני מכינה רילסים של טיפים וערך מוסף לתחום שלכם או למוצר שלכם, מוכנים לפרסום, בלי לבקש מכם אף סרטון.</p>
   </div>
  </div>
 </section>
@@ -341,6 +346,8 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
    <div><strong>3</strong><span>שאלות בלבד בדף ההטבה, קל למלא מהטלפון</span></div>
    <div><strong>1:1</strong><span>תשובה אישית לכל פנייה, עם הצעה לשעה פנויה</span></div>
   </div>
+  <p class="learn">לפני כן, בנובמבר, הרצתי לקליניקה קמפיין שאלון. על מה שלמדתי ממנו בניתי את קמפיין דצמבר, שהוא הכי חזק עד עכשיו. ככה אני עובדת: כל קמפיין נמדד, והבא אחריו חזק עוד יותר.</p>
+  <div class="mid"><a class="btn cta" href="#">לבדיקה חינמית לעסק שלכם</a><p>בדיקת פרופיל חינמית, תוך 24 שעות</p></div>
  </div>
 </section>
 
@@ -387,28 +394,32 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
 <section class="band light" id="prices">
  <div class="wrap">
   <h2>מחירי השקה</h2>
-  <p class="sub">אני בתחילת הדרך, אז המחירים עכשיו נמוכים בכוונה. אותן חבילות לעסקים ולמוצרים, בלי התחייבות, ואפשר להפסיק בכל חודש.</p>
+  <p class="sub">אני בתחילת הדרך, אז המחירים עכשיו נמוכים בכוונה. אותן חבילות לעסקים ולמוצרים. בלי התחייבות, אפשר להפסיק בכל חודש.</p>
   <div class="plans">
    <div class="plan">
     <h3>סידור בסיס</h3><span class="per">חד פעמי</span>
     <div class="price">390 ₪</div>
+    <div class="vat">כולל מע"מ</div>
     <ul><li>שכתוב ביו והיילייטס, או דף הנחיתה של המוצר</li><li>סידור פרופיל הגוגל</li><li>הודעת פתיחה אוטומטית בוואטסאפ ביזנס</li><li>3 תבניות לפוסטים</li></ul>
    </div>
    <div class="plan main">
-    <span class="crown">הכי מבוקשת</span>
+    <span class="crown">הכי מתאימה להתחלה</span>
     <h3>לידים מקמפיין</h3><span class="per">לחודש, בנוסף לתקציב הפרסום</span>
     <div class="price">890 ₪</div>
+    <div class="vat">כולל מע"מ</div>
     <ul><li>קמפיין במטא כולל עיצוב המודעות</li><li>שאלון או דף נחיתה, לתורים או להרשמות</li><li>מעקב אחרי כל ליד</li><li>דוח קצר כל שבוע</li></ul>
-    <p class="later">תקציב פרסום אפשר להתחיל מ-400 ₪ בחודש</p>
+    <p class="later">תקציב פרסום אפשר להתחיל מ-400 ₪ בחודש, כלומר בערך 1,290 ₪ בחודש בסך הכול.</p>
    </div>
    <div class="plan">
     <h3>שיווק מלא</h3><span class="per">לחודש, בנוסף לתקציב הפרסום</span>
+    <div class="was">מחיר השקה, במקום <s>2,490 ₪</s></div>
     <div class="price">1,890 ₪</div>
+    <div class="vat">כולל מע"מ</div>
     <ul><li>כל מה שבחבילת הלידים</li><li>8 רילסים של ערך מוסף, בלי לצלם</li><li>תכנון ותזמון של פוסטים וסטוריז לכל החודש</li><li>פגישת אסטרטגיה חודשית</li></ul>
    </div>
   </div>
   <div class="trial">
-   <p><b>ל-3 העסקים הראשונים:</b> חודש ניסיון בחבילת הלידים ב-490 ₪, בתמורה להמלצה כתובה.</p>
+   <p><b>ל-3 העסקים הראשונים:</b> חודש ניסיון בחבילת הלידים ב-490 ₪ כולל מע"מ, בתמורה להמלצה כתובה.</p>
    <a class="btn cta" href="#">אני רוצה לבדוק</a>
   </div>
  </div>
@@ -418,33 +429,33 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
  <div class="sky" aria-hidden="true" data-stars="22"></div>
  <div class="wrap">
   <h2>מי עומדת <em>מאחורי PIXIE BIZ</em></h2>
-  <p class="sub">ביום אני מנהלת צוות פיתוח תוכנה, אז אני יודעת כמה עבודה נכנסת במוצר. את המודעות והרילסים אני יוצרת בעצמי. שני העולמות האלה נפגשים בשיווק שאני בונה לך.</p>
+  <p class="sub">תוכן שנראה טוב, ושיטה שבודקת שהוא באמת מביא לקוחות. את שני הצדדים אני עושה בעצמי, בשבילכם.</p>
   <div class="pair">
    <div class="side fairy">
-    <img src="img/milena-magic.jpg" width="640" height="800" alt="מילנה בשמלה ירוקה" loading="lazy">
+    <img src="img/selena-60sec.jpg" width="640" height="800" alt="קרוסלה שעיצבתי לקליניקה SELENA: כלל 60 השניות בניקוי הפנים" loading="lazy">
     <span class="tag">הצד היצירתי</span>
     <h3>יצירה ועיצוב</h3>
-    <p class="role">התוכן שאני מכינה בשבילך</p>
+    <p class="role">התוכן שאני מכינה בשבילכם</p>
     <ul>
      <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>רילסים ומודעות בלי שתצטרכו לצלם</li>
      <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>רעיונות שעוצרים את הגלילה</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>שפה שמדברת אל הלקוחות שלך</li>
+     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>שפה חמה שמדברת אל הלקוחות שלכם</li>
     </ul>
    </div>
    <div class="amp" aria-hidden="true">&amp;</div>
    <div class="side tech">
-    <img src="img/milena-lead.jpg" width="640" height="800" alt="מילנה בחולצה כהה, ראש צוות פיתוח" loading="lazy">
-    <span class="tag">הצד הטכנולוגי</span>
-    <h3>פיתוח וטכנולוגיה</h3>
-    <p class="role">מנהלת צוות פיתוח תוכנה</p>
+    <img src="img/milena-lead.jpg" width="640" height="800" alt="מילנה, PIXIE BIZ" loading="lazy">
+    <span class="tag">הצד השיטתי</span>
+    <h3>שיטה ומספרים</h3>
+    <p class="role">ראש של מהנדסת, לב של בת לקוסמטיקאית</p>
     <ul>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>5 שנות ניסיון בפיתוח תוכנה</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>כלי ה-AI החדשים ביותר</li>
-     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>מערכות שרצות לבד ומספרים שאפשר לבדוק</li>
+     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>בודקת את המודעות שלכם כל יום</li>
+     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>מה שלא מביא לקוחות נעצר</li>
+     <li><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st"/></svg>דוח פשוט כל שבוע, בלי מילים מסובכות</li>
     </ul>
    </div>
   </div>
-  <p class="both">וכל זה בשביל שהלקוחות יגיעו.</p>
+  <p class="both">וכל זה בשביל שיגיעו אליכם יותר לקוחות.</p>
  </div>
 </section>
 
@@ -452,14 +463,15 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
  <div class="wrap two">
   <div>
    <h2>נעים להכיר, אני מילנה</h2>
-   <p class="sub">יש לי 5 שנות ניסיון בפיתוח תוכנה, וביום אני מנהלת צוות פיתוח. אני עובדת עם כלי ה-AI החדשים ביותר, וזה מה שאני מביאה לשיווק: מערכות שרצות לבד ומספרים שאפשר לבדוק.</p>
-   <p class="sub">אני עונה בעצמי לכל פנייה, בלי נציגים ובלי מוקד.</p>
+   <p class="sub">אני יודעת כמה קשה לנהל עסק, לענות להודעות ולשווק באותו יום. כל שיטה שאני מציעה בניתי ובדקתי קודם על קליניקה אמיתית לטיפולי פנים בבאר שבע.</p>
+   <p class="sub">אני מגיעה מעולם התוכנה, אז אני עובדת עם שיטה: בודקת את המודעות כל יום, עוצרת את מה שלא עובד, ושולחת לכם דוח פשוט כל שבוע.</p>
+   <p class="sub">אני עונה בעצמי לכל פנייה, ולא מעבירה אתכם לנציג.</p>
   </div>
   <div>
    <h2>שאלות</h2>
-   <details><summary>מה מקבלים בבדיקה החינמית?</summary><p>אני עוברת על האינסטגרם, על פרופיל הגוגל או על דף הנחיתה, ושולחת תוך 24 שעות 3 תיקונים מוחשיים, עם הסבר איך לעשות אותם לבד בחצי שעה. בלי שיחת מכירה.</p></details>
+   <details><summary>מה מקבלים בבדיקה החינמית?</summary><p>אני עוברת על האינסטגרם, על פרופיל הגוגל או על דף הנחיתה ושולחת תוך 24 שעות 3 תיקונים מוחשיים, עם הסבר איך לעשות אותם לבד בחצי שעה. בלי שיחת מכירה.</p></details>
    <details><summary>זה מתאים גם לאפליקציה או לקורס דיגיטלי?</summary><p>כן. אותה שיטה עובדת גם למוצר: מסר אחד חד, דף נחיתה עם פעולה אחת, קמפיין לקהל המדויק ומעקב אחרי כל מי שהתעניין.</p></details>
-   <details><summary>צריך לצלם סרטונים?</summary><p>לא. את הרילסים והמודעות אני מכינה בעצמי. אם יש לך תמונות של עבודות או צילומי מסך של המוצר, הם עוזרים, אבל זה לא תנאי.</p></details>
+   <details><summary>צריך לצלם סרטונים?</summary><p>לא. את הרילסים והמודעות אני מכינה בעצמי. אם יש לכם תמונות של העסק, הן עוזרות, אבל זה לא תנאי.</p></details>
    <details><summary>כמה תקציב פרסום צריך?</summary><p>אפשר להתחיל מ-400 ₪ בחודש.</p></details>
    <details><summary>יש התחייבות?</summary><p>לא. משלמים חודש בחודש ואפשר להפסיק בכל שלב.</p></details>
   </div>
@@ -471,10 +483,12 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
  <div class="wrap">
   <h2>רוצים לדעת מה הייתי משנה אצלכם?</h2>
   <p>השאירו פרטים ותקבלו 3 תיקונים לפרופיל או לדף הנחיתה, בחינם, תוך 24 שעות.</p>
-  <a class="btn cta" href="#"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקה חינמית</a>
-  <p class="alt">או פשוט <a href="https://ig.me/m/pixie.biz" target="_blank" rel="noopener">כתבו לי "בדיקה" בהודעה באינסטגרם</a>, ואני חוזרת אליכם בעצמי.</p>
+  <a class="btn cta" href="#"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקת פרופיל חינמית</a>
+  <p class="alt">או פשוט כתבו לי <a href="https://wa.me/972525576652?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%9C%D7%A0%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%97%D7%99%D7%A0%D7%9E%D7%99%D7%AA%20%D7%9C%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener">בוואטסאפ</a> או <a href="https://ig.me/m/pixie.biz" target="_blank" rel="noopener">באינסטגרם</a>, ואני חוזרת אליכם בעצמי.</p>
  </div>
 </section>
+
+<a class="btn cta sticky" href="#" aria-label="לבדיקת פרופיל חינמית"><svg viewBox="-11 -11 22 22" aria-hidden="true"><use href="#st" fill="#2a1d05"/></svg>לבדיקת פרופיל חינמית</a>
 
 <footer><b data-brand>PIXIE BIZ</b> · אני מביאה לקוחות לעסקים ולמוצרים · <a href="https://www.instagram.com/pixie.biz/" target="_blank" rel="noopener">@pixie.biz באינסטגרם</a></footer>
 
@@ -495,6 +509,17 @@ footer b{font-family:"Cinzel Decorative",Georgia,serif;color:var(--gold2);letter
   s.innerHTML = Array.from({length: n}, (_, i) =>
    `<i class="${i % 5 === 0 ? "b" : ""}" style="top:${(rnd()*96).toFixed(1)}%;left:${(rnd()*98).toFixed(1)}%"></i>`).join("");
  });
+}
+
+// sticky mobile button: shows after the hero, hides near the final call to action
+{
+ const s=document.querySelector(".sticky"),hero=document.querySelector(".hero"),fin=document.querySelector(".final");
+ if(s&&hero&&fin&&"IntersectionObserver" in window){
+  let pastHero=false,atEnd=false;
+  const upd=()=>s.classList.toggle("on",pastHero&&!atEnd);
+  new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting;upd()}).observe(hero);
+  new IntersectionObserver(([e])=>{atEnd=e.isIntersecting;upd()}).observe(fin);
+ }
 }
 
 // two sides reveal
